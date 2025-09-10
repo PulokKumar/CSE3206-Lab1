@@ -15,6 +15,7 @@ using namespace std;
 int main(){
 int n;
 cin>>n;
+int x=5;
 int a[n];
 cout<<pfs[2]<<endl; //All globally declared arrays are filled with 0
 for(int i=1;i<=n;i++){
